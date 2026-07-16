@@ -1,0 +1,4 @@
+Place your real product catalogue PDF here and name it exactly:
+  catalogue.pdf
+So the final path is: assets/catalogue.pdf
+This placeholder text file can then be deleted.
